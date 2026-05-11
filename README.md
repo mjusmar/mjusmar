@@ -19,7 +19,6 @@ Currently building a pipeline that gives robots object-level awareness of their 
 🌱 Always learning at the intersection of robotics & deep learning
 📍 Jeonju, 🇰🇷
 
-
 🚀 featured project
 Object-Level Semantic Gaussian Mapping
 
@@ -43,13 +42,14 @@ Mostrar imagen
 Mostrar imagen
 
 📊 github stats
+
 <div align="center">
 Mostrar imagen
 </div>
 
 🌐 research interests
-Robotics Perception  ·  3D Scene Understanding  ·  Semantic SLAM
-Gaussian Splatting   ·  Vision-Language Models  ·  Open-Vocabulary Mapping
+Robotics Perception · 3D Scene Understanding · Semantic SLAM
+Gaussian Splatting · Vision-Language Models · Open-Vocabulary Mapping
 Object-Level Scene Representation
 
 <div align="center">
