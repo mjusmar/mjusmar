@@ -5,7 +5,7 @@ M.S. Electronic Engineering @ Jeonbuk National University
 
 Building object-level 3D scene representations for robot perception using RGB-D, Gaussian Splatting, and vision-language models.
 
-[Portfolio](https://mjusmar.github.io/) · [LinkedIn](TU_LINKEDIN) · [Email](mailto:mariajoseusma@hotmail.com)
+[Portfolio](https://mjusmar.github.io/) · [LinkedIn](https://www.linkedin.com/in/mjusmar) · [Email](mailto:mariajoseusma@hotmail.com)
 
 ---
 
