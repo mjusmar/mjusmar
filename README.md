@@ -1,6 +1,6 @@
 # María José Usma Rodas 🤖
 
-**Robotics Perception · 3D Scene Understanding · Semantic Gaussian Mapping**  
+**Robotics Perception · 3D Scene Understanding · Gaussian Splatting SLAM**  
 M.S. Electronic Engineering @ Jeonbuk National University
 
 Building object-level 3D scene representations for robot perception using RGB-D, Gaussian Splatting, and vision-language models.
